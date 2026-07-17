@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+gitpython
+chromadb
+sentence-transformers
+langchain-text-splitters
+rank_bm25
+networkx
+google-genai
+sqlalchemy
+python-jose[cryptography]
+bcrypt
+email-validator
